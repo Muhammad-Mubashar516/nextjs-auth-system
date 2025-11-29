@@ -30,6 +30,10 @@ export default function Navbar() {
                   <Link href="/dashboard" className="hover:bg-gray-700 px-3 py-2 rounded-md font-medium">
                     Dashboard
                   </Link>
+                  
+<Link href="/chat" className="hover:bg-gray-700 px-3 py-2 rounded-md font-medium">
+  Chat Room
+</Link>
                   <span className="text-gray-400 text-sm px-2">
                     {session.user.name}
                   </span>
